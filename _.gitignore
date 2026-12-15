@@ -1,0 +1,6 @@
+imagenes/
+*.png
+*.jpg
+__pycache__/
+claude_desktop_config*.json
+.env
